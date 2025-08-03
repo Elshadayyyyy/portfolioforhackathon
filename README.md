@@ -2,12 +2,12 @@
 A personal portfolio website showcasing my skills, education, projects, and interests.
 
 # Features
-### Home: A welcoming introduction to my professional background and a quick overview of my skills.
-### About: A more detailed look into my background, passions, and what drives my work in technology.
-### Education: A list of my academic and professional achievements, including institutions and certifications.
-### Interests: An insight into the technologies and fields that fascinate me, such as Artificial Intelligence, Web Development, and Data Science.
-### Projects: A gallery of my personal and internship projects, with descriptions of their purpose, tech stacks, and links to live demos or GitHub repositories.
-### Contact: All the necessary information to get in touch with me, including links to my LinkedIn, GitHub, and email.
+Home: A welcoming introduction to my professional background.
+About: A more detailed look into my Professional Summary, Technical Skills, Real world Experience.
+Education: My educational journey 
+Interests: An insight into the technologies and just things that fascinate me.
+Projects: A showcase of my personal and internship projects, and some with descriptions, tech stacks, and links to live demos or GitHub repositories(if it have any).
+Contact: Links to my LinkedIn, GitHub, and email.
 
 # Tech Stack
 This portfolio is built using standard web technologies.
